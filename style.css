@@ -1,0 +1,113 @@
+body{
+    background-color:  #29292e;
+    margin: 80px;
+}
+#body{
+padding-top: 88px;
+padding-left: 80px;
+padding-right: 80px;
+background-color: #F5F4F0;
+font-family: "Open Sans", sans-serif;
+
+}
+.headline{
+   color: #E1624F;
+   text-transform: uppercase;
+   font-weight: bold;
+   line-height: auto;
+   font-size: 16px;
+   margin: 0;
+   /* Preciso colocar margin 0 para não deixar o estilo do h2 de margim pegar para ele */
+}
+
+h1{
+    font-size: 36px;
+    font-weight: bold;
+    padding: 0;
+    margin-top: 8px;
+    margin-bottom: 40px;
+}
+
+img{
+    border-radius:28px ;
+    max-height: 660px;
+    width: 100%;
+}
+.caption{
+    font-size: 16px;
+    font-style: italic;
+    text-align: center;
+    margin-top: 24px;
+    margin-bottom: 40px;
+    color: #333333;
+}
+
+#destinos{
+    margin-top: 64px;
+}
+
+.divider {
+    width: 100%;
+    height: 1px;
+    background-color: #d9d9d9;
+  }
+  
+h2{
+    font-size: 32px;
+    margin-top: 2px;
+    font-weight: bold; 
+    margin-bottom: 8px;
+}
+p{
+    font-size: 16px;
+    margin-top: 0;
+    color:#333333
+}
+img[src="assets/secondimage.png"] {
+    margin-top: 48px;
+  }
+  
+h3{
+    font-size: 28px;
+    font-weight: 800; 
+
+}
+
+ #corroxa{
+    color: #591B98;
+ }
+
+ #corrosa{
+    color: #E5245E;
+ }
+
+ #corlaranja{
+    color: #E95E10;
+ }
+.historia{
+    color: #0C51A7;
+    font-size: 16px;
+
+}
+span{
+    font-weight: bold; 
+    
+}
+#ultimoparagrafo{
+    padding-top: 40px;
+    text-align: center;
+}
+footer {
+    font-family: "Alice", serif;
+    font-style: normal;
+    text-align: center;
+    font-size: 16px;
+    padding-bottom: 48px;
+    color: #333333;
+    padding-top: 65px;
+}
+footer img{
+    vertical-align: middle;
+    max-width: 20px;
+    height: 20px;
+}
